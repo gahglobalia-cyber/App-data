@@ -1,0 +1,93 @@
+{
+    "success": true,
+    "mainScreen": {
+        "backgroundImage": null,
+        "backgroundGif": "https://mathkid-backend-1.onrender.com/uploads/category/1766488917681-main-gif.webp",
+        "audio": null
+    },
+    "categories": [
+        {
+            "_id": "689ecfb8ee2c5e8ff9795803",
+            "name": "Alphabet",
+            "gif": "https://mathkid-backend-1.onrender.com/uploads/category/1766485839261-Alphabet.webp",
+            "createdAt": "2025-08-15T06:12:08.524Z",
+            "updatedAt": "2025-12-24T07:13:57.106Z",
+            "__v": 4,
+            "audio": "https://mathkid-backend-1.onrender.com/uploads/category/1756885314390-Alphabetmain.mp3",
+            "ageGroup": "2-4",
+            "backgroundGif": [
+                "https://mathkid-backend-1.onrender.com/uploads/category/1766560437064-1.webp",
+                "https://mathkid-backend-1.onrender.com/uploads/category/1766560437090-2.webp",
+                "https://mathkid-backend-1.onrender.com/uploads/category/1766560437091-3.webp",
+                "https://mathkid-backend-1.onrender.com/uploads/category/1766560437097-4.webp"
+            ],
+            "backgroundImage": null
+        },
+        {
+            "_id": "68e75374f0755b2242d9efc1",
+            "name": "Number",
+            "gif": "https://mathkid-backend-1.onrender.com/uploads/category/1766485962028-number-tracing.webp",
+            "audio": "https://mathkid-backend-1.onrender.com/uploads/category/1755755429341-NumberMain.mp3",
+            "ageGroup": "4-5",
+            "createdAt": "2025-10-09T06:17:24.899Z",
+            "updatedAt": "2025-12-24T07:34:35.419Z",
+            "__v": 1,
+            "backgroundGif": [
+                "https://mathkid-backend-1.onrender.com/uploads/category/1766561675393-1.webp",
+                "https://mathkid-backend-1.onrender.com/uploads/category/1766561675396-2.webp",
+                "https://mathkid-backend-1.onrender.com/uploads/category/1766561675397-3.webp",
+                "https://mathkid-backend-1.onrender.com/uploads/category/1766561675407-4.webp"
+            ],
+            "backgroundImage": null
+        },
+        {
+            "_id": "69396305158a88573b143451",
+            "name": "LetsPlays",
+            "gif": "https://mathkid-backend-1.onrender.com/uploads/category/1766485796578-letsplay.webp",
+            "backgroundImage": null,
+            "backgroundGif": [
+                "https://mathkid-backend-1.onrender.com/uploads/category/1765427580199-1.gif"
+            ],
+            "audio": null,
+            "createdAt": "2025-12-10T12:09:41.767Z",
+            "updatedAt": "2025-12-23T10:29:56.673Z",
+            "__v": 0
+        },
+        {
+            "backgroundGif": [],
+            "_id": "68a54f154fff4f7e8bff9bde",
+            "name": "Paint",
+            "gif": "https://mathkid-backend-1.onrender.com/uploads/category/1766485882928-color-paint.webp",
+            "createdAt": "2025-08-20T04:29:09.545Z",
+            "updatedAt": "2025-12-23T10:31:22.953Z",
+            "__v": 0,
+            "audio": "https://mathkid-backend-1.onrender.com/uploads/category/1756885440459-Paint.mp3",
+            "ageGroup": "4-5",
+            "backgroundImage": null
+        },
+        {
+            "backgroundGif": [],
+            "_id": "68a54fd34fff4f7e8bff9be7",
+            "name": "Phone",
+            "gif": "https://mathkid-backend-1.onrender.com/uploads/category/1766485938274-baby phone.webp",
+            "createdAt": "2025-08-20T04:32:19.232Z",
+            "updatedAt": "2025-12-23T10:32:18.299Z",
+            "__v": 0,
+            "audio": "https://mathkid-backend-1.onrender.com/uploads/category/1756885496181-1754540543824-1734691022225-safeHouse.mp3",
+            "ageGroup": "0-2",
+            "backgroundImage": null
+        },
+        {
+            "_id": "68a54fc54fff4f7e8bff9be4",
+            "name": "Balloon",
+            "gif": "https://mathkid-backend-1.onrender.com/uploads/category/1766642629026-balloon-poping.webp",
+            "createdAt": "2025-08-20T04:32:05.499Z",
+            "updatedAt": "2025-12-25T06:03:49.059Z",
+            "__v": 1,
+            "audio": "https://mathkid-backend-1.onrender.com/uploads/category/1756885538681-Ballon_Pop.mp3",
+            "ageGroup": "0-2",
+            "backgroundGif": [],
+            "backgroundImage": null
+        }
+    ]
+}
